@@ -1,17 +1,1 @@
-plt.plot(x,y , color='red')
-# plt.grid(True)
-# plt.xlabel("x-axis")
-# plt.ylabel("y-axis")
-# plt.show()
-
-# plt.bar(x,y, color='green')
-# plt.grid(True)
-# plt.xlabel("x-axis")
-# plt.ylabel("y-axis")
-# plt.show()
-
-# plt.scatter(x, y, color='red')
-# plt.title("Scatter Plot Example")
-# plt.xlabel("X-axis")
-# plt.ylabel("Y-axis")
-# plt.show()
+Hsistogram
